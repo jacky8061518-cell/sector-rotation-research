@@ -16,7 +16,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00416A,00416A.TW,主動台新臺灣中小,上市,ETF,主動式 ETF,19,True,False
 00418A,00418A.TW,主動復華台灣新星,上市,ETF,主動式 ETF,19,True,False
 00419A,00419A.TW,主動施羅德AI台股,上市,ETF,主動式 ETF,10,True,False
-00420A,00420A.TW,主動野村亞洲科技,上市,ETF,主動式 ETF,3,True,False
+00420A,00420A.TW,主動野村亞洲科技,上市,ETF,主動式 ETF,2,True,False
 00421A,00421A.TW,主動摩根日本鑫收,上市,ETF,主動式 ETF,4,True,False
 00422A,00422A.TW,主動摩根歐洲鑫收,上市,ETF,主動式 ETF,4,True,False
 00423A,00423A.TW,主動聯博全球高息,上市,ETF,主動式 ETF,1,True,False
@@ -252,9 +252,9 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 009828,009828.TW,中信台日韓PCB,上市,ETF,海外股票 ETF,70,True,False
 009829,009829.TW,大華韓國KOSPI 50,上市,ETF,海外股票 ETF,70,True,False
 00982T,00982T.TW,平衡兆豐台美動能,上市,ETF,海外股票 ETF,215,True,False
-009830,009830.TW,中信金屬及礦業,上市,ETF,海外股票 ETF,1,True,False
+009830,009830.TW,中信金屬及礦業,上市,ETF,海外股票 ETF,3,True,False
 009831,009831.TW,FT核心AI電力算力,上市,ETF,海外股票 ETF,33,True,False
-009833,009833.TW,野村韓國科技30,上市,ETF,海外股票 ETF,3,True,False
+009833,009833.TW,野村韓國科技30,上市,ETF,海外股票 ETF,2,True,False
 009835,009835.TW,貝萊德世界礦業,上市,ETF,海外股票 ETF,6,True,False
 00411A,00411A.TWO,主動統一前沿科技,上櫃,ETF,主動式 ETF,78,True,False
 00980D,00980D.TWO,主動聯博投等入息,上櫃,ETF,主動式 ETF,325,True,True
