@@ -357,6 +357,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00989B,00989B.TWO,台新美國非投等債,上櫃,ETF,債券 ETF,146,True,False
 00990B,00990B.TWO,國泰收益非投等債,上櫃,ETF,債券 ETF,110,True,False
 00992B,00992B.TWO,街口優息非投債,上櫃,ETF,債券 ETF,49,True,False
+00993B,00993B.TWO,匯理A級公司債,上櫃,ETF,債券 ETF,1,True,False
 006201,006201.TWO,元大富櫃50,上櫃,ETF,台灣股票 ETF,3652,True,True
 00840B,00840B.TWO,凱基IG精選15+,上櫃,ETF,台灣股票 ETF,1827,True,True
 00888,00888.TWO,永豐台灣ESG,上櫃,ETF,台灣股票 ETF,1392,True,True
