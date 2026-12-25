@@ -1,6 +1,6 @@
 Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price database,Backtest ready
-00400A,00400A.TW,主動國泰動能高息,上市,ETF,主動式 ETF,152,True,False
-00401A,00401A.TW,主動摩根台灣鑫收,上市,ETF,主動式 ETF,152,True,False
+00400A,00400A.TW,主動國泰動能高息,上市,ETF,主動式 ETF,151,True,False
+00401A,00401A.TW,主動摩根台灣鑫收,上市,ETF,主動式 ETF,151,True,False
 00402A,00402A.TW,主動安聯美國科技,上市,ETF,主動式 ETF,116,True,False
 00403A,00403A.TW,主動統一升級50,上市,ETF,主動式 ETF,142,True,False
 00404A,00404A.TW,主動聯博動能50,上市,ETF,主動式 ETF,128,True,False
@@ -10,35 +10,35 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00408A,00408A.TW,主動第一金優股息,上市,ETF,主動式 ETF,116,True,False
 00409A,00409A.TW,主動復華全球50,上市,ETF,主動式 ETF,76,True,False
 00410A,00410A.TW,主動永豐科技趨勢,上市,ETF,主動式 ETF,81,True,False
-00412A,00412A.TW,主動安聯亞半導體,上市,ETF,主動式 ETF,51,True,False
+00412A,00412A.TW,主動安聯亞半導體,上市,ETF,主動式 ETF,50,True,False
 00413A,00413A.TW,主動玉山關鍵科技,上市,ETF,主動式 ETF,32,True,False
-00415A,00415A.TW,主動群益核心50,上市,ETF,主動式 ETF,51,True,False
-00416A,00416A.TW,主動台新臺灣中小,上市,ETF,主動式 ETF,35,True,False
+00415A,00415A.TW,主動群益核心50,上市,ETF,主動式 ETF,50,True,False
+00416A,00416A.TW,主動台新臺灣中小,上市,ETF,主動式 ETF,32,True,False
 00418A,00418A.TW,主動復華台灣新星,上市,ETF,主動式 ETF,32,True,False
-00419A,00419A.TW,主動施羅德AI台股,上市,ETF,主動式 ETF,14,True,False
+00419A,00419A.TW,主動施羅德AI台股,上市,ETF,主動式 ETF,13,True,False
 00420A,00420A.TW,主動野村亞洲科技,上市,ETF,主動式 ETF,1,True,False
 00421A,00421A.TW,主動摩根日本鑫收,上市,ETF,主動式 ETF,13,True,False
 00422A,00422A.TW,主動摩根歐洲鑫收,上市,ETF,主動式 ETF,13,True,False
-00423A,00423A.TW,主動聯博全球高息,上市,ETF,主動式 ETF,9,True,False
-00425A,00425A.TW,主動聯博未來龍頭,上市,ETF,主動式 ETF,9,True,False
+00423A,00423A.TW,主動聯博全球高息,上市,ETF,主動式 ETF,8,True,False
+00425A,00425A.TW,主動聯博未來龍頭,上市,ETF,主動式 ETF,8,True,False
 00980A,00980A.TW,主動野村臺灣優選,上市,ETF,主動式 ETF,401,True,True
 00981A,00981A.TW,主動統一台股增長,上市,ETF,主動式 ETF,365,True,True
 00982A,00982A.TW,主動群益台灣強棒,上市,ETF,主動式 ETF,390,True,True
 00983A,00983A.TW,主動中信ARK創新,上市,ETF,主動式 ETF,365,True,True
 00984A,00984A.TW,主動安聯台灣高息,上市,ETF,主動式 ETF,359,True,True
-00985A,00985A.TW,主動野村台灣50,上市,ETF,主動式 ETF,331,True,True
-00986A,00986A.TW,主動台新龍頭成長,上市,ETF,主動式 ETF,318,True,True
+00985A,00985A.TW,主動野村台灣50,上市,ETF,主動式 ETF,330,True,True
+00986A,00986A.TW,主動台新龍頭成長,上市,ETF,主動式 ETF,316,True,True
 00987A,00987A.TW,主動台新優勢成長,上市,ETF,主動式 ETF,221,True,False
 00988A,00988A.TW,主動統一全球創新,上市,ETF,主動式 ETF,269,True,True
 00989A,00989A.TW,主動摩根美國科技,上市,ETF,主動式 ETF,269,True,True
-00990A,00990A.TW,主動元大AI新經濟,上市,ETF,主動式 ETF,247,True,False
+00990A,00990A.TW,主動元大AI新經濟,上市,ETF,主動式 ETF,246,True,False
 00991A,00991A.TW,主動復華未來50,上市,ETF,主動式 ETF,221,True,False
 00992A,00992A.TW,主動群益科技創新,上市,ETF,主動式 ETF,221,True,False
 00993A,00993A.TW,主動安聯台灣,上市,ETF,主動式 ETF,188,True,False
 00994A,00994A.TW,主動第一金台股優,上市,ETF,主動式 ETF,188,True,False
 00995A,00995A.TW,主動中信台灣卓越,上市,ETF,主動式 ETF,188,True,False
-00996A,00996A.TW,主動兆豐台灣豐收,上市,ETF,主動式 ETF,152,True,False
-00997A,00997A.TW,主動群益美國增長,上市,ETF,主動式 ETF,152,True,False
+00996A,00996A.TW,主動兆豐台灣豐收,上市,ETF,主動式 ETF,151,True,False
+00997A,00997A.TW,主動群益美國增長,上市,ETF,主動式 ETF,151,True,False
 00999A,00999A.TW,主動野村臺灣高息,上市,ETF,主動式 ETF,142,True,False
 00680L,00680L.TW,元大美債20正2,上市,ETF,債券 ETF,2404,True,True
 00681R,00681R.TW,元大美債20反1,上市,ETF,債券 ETF,2404,True,True
@@ -54,7 +54,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00983D,00983D.TW,主動富邦複合收益,上市,ETF,債券 ETF,269,True,True
 00984D,00984D.TW,主動聯博全球非投,上市,ETF,債券 ETF,188,True,False
 00985B,00985B.TW,群益ESG投等債0-5,上市,ETF,債券 ETF,305,True,True
-00991B,00991B.TW,貝萊德A級公司債,上市,ETF,債券 ETF,97,True,False
+00991B,00991B.TW,貝萊德A級公司債,上市,ETF,債券 ETF,96,True,False
 0050,0050.TW,元大台灣50,上市,ETF,台灣股票 ETF,3657,True,True
 0051,0051.TW,元大中型100,上市,ETF,台灣股票 ETF,3657,True,True
 0052,0052.TW,富邦科技,上市,ETF,台灣股票 ETF,3657,True,True
@@ -126,8 +126,8 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00708L,00708L.TW,期元大S&amp;P黃金正2(原名：元大S&amp;P黃金正2),上市,ETF,商品／期貨 ETF,2267,True,True
 00738U,00738U.TW,期元大道瓊白銀(原名：元大道瓊白銀),上市,ETF,商品／期貨 ETF,2055,True,True
 00763U,00763U.TW,期街口道瓊銅,上市,ETF,商品／期貨 ETF,1943,True,True
-009832,009832.TW,兆豐美國黃金,上市,ETF,商品／期貨 ETF,39,True,False
-009834,009834.TW,貝萊德世界黃金,上市,ETF,商品／期貨 ETF,14,True,False
+009832,009832.TW,兆豐美國黃金,上市,ETF,商品／期貨 ETF,32,True,False
+009834,009834.TW,貝萊德世界黃金,上市,ETF,商品／期貨 ETF,13,True,False
 00631L,00631L.TW,元大台灣50正2,上市,ETF,槓桿／反向 ETF,2961,True,True
 00632R,00632R.TW,元大台灣50反1,上市,ETF,槓桿／反向 ETF,2961,True,True
 00633L,00633L.TW,富邦上証正2,上市,ETF,槓桿／反向 ETF,2956,True,True
@@ -232,35 +232,35 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00964,00964.TW,中信亞太高股息,上市,ETF,海外股票 ETF,510,True,True
 00965,00965.TW,元大航太防衛科技,上市,ETF,海外股票 ETF,510,True,True
 00971,00971.TW,野村美國研發龍頭,上市,ETF,海外股票 ETF,437,True,True
-00972,00972.TW,野村日本動能高息,上市,ETF,海外股票 ETF,97,True,False
+00972,00972.TW,野村日本動能高息,上市,ETF,海外股票 ETF,96,True,False
 009800,009800.TW,中信NASDAQ,上市,ETF,海外股票 ETF,437,True,True
 009801,009801.TW,中信美國創新科技,上市,ETF,海外股票 ETF,437,True,True
 009805,009805.TW,台新美國電力基建,上市,ETF,海外股票 ETF,390,True,True
 009810,009810.TW,玉山全球藍籌100,上市,ETF,海外股票 ETF,359,True,True
-009811,009811.TW,統一美國50ETF基金,上市,ETF,海外股票 ETF,331,True,True
-009812,009812.TW,野村日本東證,上市,ETF,海外股票 ETF,296,True,True
+009811,009811.TW,統一美國50ETF基金,上市,ETF,海外股票 ETF,330,True,True
+009812,009812.TW,野村日本東證,上市,ETF,海外股票 ETF,291,True,True
 009813,009813.TW,貝萊德標普卓越50,上市,ETF,海外股票 ETF,256,True,True
 009817,009817.TW,國泰大和日本不動產收息ETF基金,上市,ETF,海外股票 ETF,188,True,False
-009818,009818.TW,華南永昌NASDAQxT,上市,ETF,海外股票 ETF,152,True,False
-009819,009819.TW,中信數據及電力,上市,ETF,海外股票 ETF,152,True,False
-00981T,00981T.TW,平衡凱基雙核收息,上市,ETF,海外股票 ETF,296,True,True
-009820,009820.TW,元大納斯達克精選,上市,ETF,海外股票 ETF,152,True,False
+009818,009818.TW,華南永昌NASDAQxT,上市,ETF,海外股票 ETF,151,True,False
+009819,009819.TW,中信數據及電力,上市,ETF,海外股票 ETF,151,True,False
+00981T,00981T.TW,平衡凱基雙核收息,上市,ETF,海外股票 ETF,291,True,True
+009820,009820.TW,元大納斯達克精選,上市,ETF,海外股票 ETF,151,True,False
 009821,009821.TW,野村稀土關鍵資源,上市,ETF,海外股票 ETF,116,True,False
 009824,009824.TW,群益美國科技巨頭ETF基金,上市,ETF,海外股票 ETF,116,True,False
-009826,009826.TW,貝萊德世界股票,上市,ETF,海外股票 ETF,97,True,False
+009826,009826.TW,貝萊德世界股票,上市,ETF,海外股票 ETF,96,True,False
 009827,009827.TW,玉山未來全球算力,上市,ETF,海外股票 ETF,66,True,False
 009828,009828.TW,中信台日韓PCB,上市,ETF,海外股票 ETF,76,True,False
 009829,009829.TW,大華韓國KOSPI 50,上市,ETF,海外股票 ETF,76,True,False
 00982T,00982T.TW,平衡兆豐台美動能,上市,ETF,海外股票 ETF,221,True,False
-009830,009830.TW,中信金屬及礦業,上市,ETF,海外股票 ETF,9,True,False
-009831,009831.TW,FT核心AI電力算力,上市,ETF,海外股票 ETF,39,True,False
+009830,009830.TW,中信金屬及礦業,上市,ETF,海外股票 ETF,8,True,False
+009831,009831.TW,FT核心AI電力算力,上市,ETF,海外股票 ETF,32,True,False
 009833,009833.TW,野村韓國科技30,上市,ETF,海外股票 ETF,1,True,False
-009835,009835.TW,貝萊德世界礦業,上市,ETF,海外股票 ETF,14,True,False
+009835,009835.TW,貝萊德世界礦業,上市,ETF,海外股票 ETF,13,True,False
 009836,009836.TW,華南永昌娛樂科技,上市,ETF,海外股票 ETF,1,True,False
 00411A,00411A.TWO,主動統一前沿科技,上櫃,ETF,主動式 ETF,81,True,False
-00980D,00980D.TWO,主動聯博投等入息,上櫃,ETF,主動式 ETF,331,True,True
-00985D,00985D.TWO,主動貝萊德優投等,上櫃,ETF,主動式 ETF,152,True,False
-00998A,00998A.TWO,主動復華金融股息,上櫃,ETF,主動式 ETF,152,True,False
+00980D,00980D.TWO,主動聯博投等入息,上櫃,ETF,主動式 ETF,330,True,True
+00985D,00985D.TWO,主動貝萊德優投等,上櫃,ETF,主動式 ETF,151,True,False
+00998A,00998A.TWO,主動復華金融股息,上櫃,ETF,主動式 ETF,151,True,False
 00679B,00679B.TWO,元大美債20年,上櫃,ETF,債券 ETF,2415,True,True
 00687B,00687B.TWO,國泰20年美債,上櫃,ETF,債券 ETF,2364,True,True
 00687C,00687C.TWO,國泰20年美債+櫃U,上櫃,ETF,債券 ETF,401,True,True
@@ -346,25 +346,25 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00970B,00970B.TWO,台新BBB投等債20+,上櫃,ETF,債券 ETF,437,True,True
 00980B,00980B.TWO,台新特選IG債10+,上櫃,ETF,債券 ETF,437,True,True
 00981B,00981B.TWO,第一金優選非投債,上櫃,ETF,債券 ETF,427,True,True
-00981D,00981D.TWO,主動中信非投等債,上櫃,ETF,債券 ETF,296,True,True
+00981D,00981D.TWO,主動中信非投等債,上櫃,ETF,債券 ETF,291,True,True
 00982B,00982B.TWO,FT投資級債20+,上櫃,ETF,債券 ETF,401,True,True
 00983B,00983B.TWO,大華優利美公債20,上櫃,ETF,債券 ETF,390,True,True
 00984B,00984B.TWO,大華優利美A債15,上櫃,ETF,債券 ETF,390,True,True
-00986D,00986D.TWO,主動復華金融債息,上櫃,ETF,債券 ETF,152,True,False
+00986D,00986D.TWO,主動復華金融債息,上櫃,ETF,債券 ETF,151,True,False
 00987B,00987B.TWO,野村10+澳洲公債,上櫃,ETF,債券 ETF,188,True,False
 00987D,00987D.TWO,主動統一美債量化,上櫃,ETF,債券 ETF,81,True,False
-00988B,00988B.TWO,玉山嚴選非投債,上櫃,ETF,債券 ETF,152,True,False
-00989B,00989B.TWO,台新美國非投等債,上櫃,ETF,債券 ETF,152,True,False
+00988B,00988B.TWO,玉山嚴選非投債,上櫃,ETF,債券 ETF,151,True,False
+00989B,00989B.TWO,台新美國非投等債,上櫃,ETF,債券 ETF,151,True,False
 00990B,00990B.TWO,國泰收益非投等債,上櫃,ETF,債券 ETF,116,True,False
-00992B,00992B.TWO,街口優息非投債,上櫃,ETF,債券 ETF,51,True,False
-00993B,00993B.TWO,匯理A級公司債,上櫃,ETF,債券 ETF,9,True,False
+00992B,00992B.TWO,街口優息非投債,上櫃,ETF,債券 ETF,50,True,False
+00993B,00993B.TWO,匯理A級公司債,上櫃,ETF,債券 ETF,8,True,False
 006201,006201.TWO,元大富櫃50,上櫃,ETF,台灣股票 ETF,3658,True,True
 00840B,00840B.TWO,凱基IG精選15+,上櫃,ETF,台灣股票 ETF,1833,True,True
 00888,00888.TWO,永豐台灣ESG,上櫃,ETF,台灣股票 ETF,1398,True,True
 00928,00928.TWO,中信上櫃ESG 30,上櫃,ETF,台灣股票 ETF,868,True,True
 009806,009806.TWO,台新標普500,上櫃,ETF,台灣股票 ETF,365,True,True
 009807,009807.TWO,台新標普科技精選,上櫃,ETF,台灣股票 ETF,365,True,True
-009814,009814.TWO,富邦標普500,上櫃,ETF,台灣股票 ETF,247,True,False
+009814,009814.TWO,富邦標普500,上櫃,ETF,台灣股票 ETF,246,True,False
 009822,009822.TWO,華南永昌未來金融,上櫃,ETF,台灣股票 ETF,128,True,False
 009823,009823.TWO,群益S&P500,上櫃,ETF,台灣股票 ETF,116,True,False
 00858,00858.TWO,永豐美國500大,上櫃,ETF,海外股票 ETF,1756,True,True
@@ -372,7 +372,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 00886,00886.TWO,永豐美國科技,上櫃,ETF,海外股票 ETF,1398,True,True
 00887,00887.TWO,永豐中國科技50大,上櫃,ETF,海外股票 ETF,1398,True,True
 00955,00955.TWO,中信日本商社,上櫃,ETF,海外股票 ETF,572,True,True
-00980T,00980T.TWO,平衡凱基美國TOP,上櫃,ETF,海外股票 ETF,318,True,True
+00980T,00980T.TWO,平衡凱基美國TOP,上櫃,ETF,海外股票 ETF,316,True,True
 009815,009815.TWO,大華美國MAG7+,上櫃,ETF,海外股票 ETF,188,True,False
 009825,009825.TWO,聯邦美國金融創新,上櫃,ETF,海外股票 ETF,116,True,False
 2323,2323.TW,中環,上市,股票,光電業,3658,True,True
@@ -470,6 +470,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 6957,6957.TW,裕慶-KY,上市,股票,其他,572,True,True
 6958,6958.TW,日盛台駿,上市,股票,其他,851,True,True
 7855,7855.TW,和運租車,上市,股票,其他,286,True,True
+7874,7874.TW,禾碩康-KY,上市,股票,其他,2,True,False
 8033,8033.TW,雷虎,上市,股票,其他,3657,True,True
 8404,8404.TW,百和興業-KY,上市,股票,其他,3658,True,True
 8411,8411.TW,福貞-KY,上市,股票,其他,3658,True,True
@@ -667,7 +668,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 7768,7768.TW,頌勝科技,上市,股票,半導體業,411,True,True
 7769,7769.TW,鴻勁,上市,股票,半導體業,510,True,True
 7822,7822.TW,倍利科,上市,股票,半導體業,411,True,True
-7843,7843.TW,英柏得,上市,股票,半導體業,9,True,False
+7843,7843.TW,英柏得,上市,股票,半導體業,353,True,True
 8016,8016.TW,矽創,上市,股票,半導體業,3658,True,True
 8028,8028.TW,昇陽半導體,上市,股票,半導體業,3658,True,True
 8081,8081.TW,致新,上市,股票,半導體業,3658,True,True
@@ -830,7 +831,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 2258,2258.TW,鴻華先進-創,上市,股票,汽車工業,676,True,True
 2497,2497.TW,怡利電,上市,股票,汽車工業,3658,True,True
 3346,3346.TW,麗清,上市,股票,汽車工業,3422,True,True
-3717,3717.TW,聯嘉投控,上市,股票,汽車工業,318,True,True
+3717,3717.TW,聯嘉投控,上市,股票,汽車工業,316,True,True
 4551,4551.TW,智伸科,上市,股票,汽車工業,3158,True,True
 4557,4557.TW,永新-KY,上市,股票,汽車工業,2725,True,True
 4569,4569.TW,六方科-KY,上市,股票,汽車工業,818,True,True
@@ -913,7 +914,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 6936,6936.TW,永鴻生技,上市,股票,生技醫療,906,True,True
 6949,6949.TW,沛爾*-創,上市,股票,生技醫療,670,True,True
 6955,6955.TW,邦睿生技-創,上市,股票,生技醫療,831,True,True
-7799,7799.TW,禾榮科,上市,股票,生技醫療,296,True,True
+7799,7799.TW,禾榮科,上市,股票,生技醫療,291,True,True
 7803,7803.TW,雲象科技-創,上市,股票,生技醫療,128,True,False
 7827,7827.TW,漢康-KY創,上市,股票,生技醫療,364,True,True
 1402,1402.TW,遠東新,上市,股票,紡織纖維,3658,True,True
@@ -959,7 +960,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 4440,4440.TW,宜新實業,上市,股票,紡織纖維,1756,True,True
 4441,4441.TW,振大環球,上市,股票,紡織纖維,1176,True,True
 2072,2072.TW,世紀能源,上市,股票,綠能環保,1459,True,True
-3708,3708.TW,上緯控股,上市,股票,綠能環保,3657,True,True
+3708,3708.TW,上緯投控,上市,股票,綠能環保,3657,True,True
 4582,4582.TW,聚恆-創,上市,股票,綠能環保,1752,True,True
 5292,5292.TW,華懋,上市,股票,綠能環保,1678,True,True
 6581,6581.TW,鋼聯,上市,股票,綠能環保,2499,True,True
@@ -1447,7 +1448,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 6928,6928.TW,攸泰科技,上市,股票,電腦及週邊設備,882,True,True
 6933,6933.TW,AMAX-KY,上市,股票,電腦及週邊設備,744,True,True
 7710,7710.TW,東擎科技,上市,股票,電腦及週邊設備,269,True,True
-7711,7711.TW,永擎,上市,股票,電腦及週邊設備,247,True,False
+7711,7711.TW,永擎,上市,股票,電腦及週邊設備,246,True,False
 8114,8114.TW,振樺電,上市,股票,電腦及週邊設備,3658,True,True
 8163,8163.TW,達方,上市,股票,電腦及週邊設備,3658,True,True
 8210,8210.TW,勤誠,上市,股票,電腦及週邊設備,3658,True,True
@@ -1609,7 +1610,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 7728,7728.TWO,光焱科技,上櫃,股票,其他電子業,670,True,True
 7792,7792.TWO,安葆,上櫃,股票,其他電子業,437,True,True
 7825,7825.TWO,和亞智慧,上櫃,股票,其他電子業,411,True,True
-7848,7848.TWO,騏億鑫,上櫃,股票,其他電子業,331,True,True
+7848,7848.TWO,騏億鑫,上櫃,股票,其他電子業,330,True,True
 8047,8047.TWO,星雲,上櫃,股票,其他電子業,3658,True,True
 8085,8085.TWO,福華,上櫃,股票,其他電子業,3658,True,True
 8092,8092.TWO,建暐,上櫃,股票,其他電子業,3658,True,True
@@ -1729,7 +1730,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 7810,7810.TWO,捷創科技,上櫃,股票,半導體業,437,True,True
 7828,7828.TWO,創新服務,上櫃,股票,半導體業,390,True,True
 7856,7856.TWO,漢測,上櫃,股票,半導體業,66,True,False
-7872,7872.TWO,登豐,上櫃,股票,半導體業,242,True,False
+7872,7872.TWO,登豐,上櫃,股票,半導體業,241,True,False
 8024,8024.TWO,佑華,上櫃,股票,半導體業,3658,True,True
 8040,8040.TWO,九暘,上櫃,股票,半導體業,3658,True,True
 8054,8054.TWO,安國,上櫃,股票,半導體業,3658,True,True
@@ -1766,7 +1767,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 6728,6728.TWO,上洋,上櫃,股票,居家生活,1849,True,True
 6968,6968.TWO,萬達寵物,上櫃,股票,居家生活,798,True,True
 7782,7782.TWO,光速火箭,上櫃,股票,居家生活,510,True,True
-7794,7794.TWO,宏碁智新,上櫃,股票,居家生活,97,True,False
+7794,7794.TWO,宏碁智新,上櫃,股票,居家生活,96,True,False
 8066,8066.TWO,來思達,上櫃,股票,居家生活,3658,True,True
 8433,8433.TWO,弘帆,上櫃,股票,居家生活,3534,True,True
 8941,8941.TWO,關中,上櫃,股票,居家生活,3658,True,True
@@ -2103,7 +2104,7 @@ Code,Yahoo ticker,Name,Market,Asset type,Industry,Price observations,In price da
 6546,6546.TWO,正基,上櫃,股票,通信網路業,2782,True,True
 6561,6561.TWO,是方,上櫃,股票,通信網路業,2306,True,True
 6588,6588.TWO,東典光電,上櫃,股票,通信網路業,2509,True,True
-7717,7717.TWO,萊德光電-KY,上櫃,股票,通信網路業,247,True,False
+7717,7717.TWO,萊德光電-KY,上櫃,股票,通信網路業,246,True,False
 8034,8034.TWO,榮群,上櫃,股票,通信網路業,3658,True,True
 8048,8048.TWO,德勝,上櫃,股票,通信網路業,3658,True,True
 8059,8059.TWO,凱碩,上櫃,股票,通信網路業,3658,True,True
